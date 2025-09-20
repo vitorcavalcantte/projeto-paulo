@@ -1,0 +1,75 @@
+/* Seletor Universal (Aplica em toda a página) */
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.divHeader{
+    text-align: center; /* Define o Alinhamento como centralizado */
+    padding-top: 10px; /* Define o espaçamento superior */
+    padding-bottom: 10px; /*Define espaçamento inferior */
+    margin-bottom: 20px; /*Define a margem inferior */
+}
+
+.divConteudo{
+    margin: 50px;
+    display: flex; /*Ativa o FlexBox*/
+    flex-wrap: wrap; /*Permite quebrar linha se faltar espaço */
+    justify-content: center; /*Centraliza os elementos da div */
+    gap: 20px; /* Espaçamento entre os produtos */
+    padding: 20px;/*Espaçamento Interno*/
+    flex: 1;
+}
+
+.divFooter {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    position: fixed;/* Fixar o Elemento na tela*/
+    bottom: 0; /* Grudar no fundo da janela*/
+    left: 0; /* Alinhar à esquerda*/
+    width: 100%; /* Sempre ocupar toda a largura da página*/ 
+}
+
+h2, p{
+    margin: 10px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+    padding-bottom: 50px;
+}
+
+ul {
+    list-style-type: none; /* Remove os marcadores padrões da lista */
+    margin: 0; /* Remove a margem padrão da lista */
+    padding: 0; /* Remove o espaçamento padrão da lista */
+    background-color: #333; /* DEfine a cor de fundo da Navbar */
+    overflow: hidden; /* Garante que o fundo da Navbar contenha os elementos flutuantes */
+    position: sticky; /* Faz a barra grudar no topo ao rolar a página */
+    top: 0; /* Define a posição fixa no topo da janela */
+}
+
+ul li {
+    float: left;/* FLutua os itens à esquerda, alinhando-os horizontalmente */   
+}
+
+ul li a {
+    display: block; /* Faça com que o link ocupe toda a área do item da lista (bloco) */
+    color: white;
+    text-align: center;
+    padding: 14px 36px; /* Cria espaçamento interno (vertical e horizontal) */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+}
+
+ul li a:hover {
+    background-color: #111111; /* Muda a cor do fundo ao passar o cursor do mouse (efeito hover)*/
+}
+
+ul li a.active{
+    background-color: red;
+}
